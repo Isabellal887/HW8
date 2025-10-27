@@ -1,0 +1,13 @@
+@charset "UTF-8";
+/* CSS Document */
+canvas {
+  display: block;
+  margin: center;
+}
+
+centered-container {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;    /* Centers vertically */
+  min-height: 100vh;      /* Ensures the container takes full viewport height for vertical centering */
+}

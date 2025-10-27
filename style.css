@@ -1,0 +1,18 @@
+html, body {
+    margin: 0;
+}
+image {
+    padding-left: 400px;
+}
+canvas {
+    display: block;
+    margin-left: 440px;
+    margin-right: 440px;
+    margin-top: 30px;
+}
+.wholething {
+    padding-left: 0in;
+    margin-left: 440px;
+    margin-right: 440px;
+    margin-top: 100px;
+}
